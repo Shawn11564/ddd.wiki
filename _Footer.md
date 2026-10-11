@@ -1,0 +1,1 @@
+[ddd](https://github.com/Shawn11564/ddd) · MIT · The authoritative spec is [`skills/ddd/`](https://github.com/Shawn11564/ddd/tree/main/skills/ddd) in the repo. [Report an issue](https://github.com/Shawn11564/ddd/issues)
